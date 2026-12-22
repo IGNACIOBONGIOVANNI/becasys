@@ -1,6 +1,7 @@
 import tkinter as tk
 from tkinter import ttk, filedialog, messagebox
 import customtkinter as ctk
+import pandas as pd
 from becasys.styles import Colors, Fonts
 
 class SociosGestionFrame(ctk.CTkFrame):
@@ -82,7 +83,6 @@ class SociosGestionFrame(ctk.CTkFrame):
 
     def load_excel(self, path):
         """Carga del archivo Excel con pandas."""
-        import pandas as pd
         try:
             df = pd.read_excel(path, engine="openpyxl")
             return df

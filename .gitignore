@@ -1,0 +1,13 @@
+# Base de datos local y exportaciones
+data/
+*.csv
+*.xlsx
+
+# Claves y entorno
+.env
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.pyc
